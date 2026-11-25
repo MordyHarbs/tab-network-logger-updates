@@ -11,6 +11,11 @@
           "version": "1.2.2",
           "update_link": "https://raw.githubusercontent.com/MordyHarbs/tab-network-logger-updates/main/releases/tab-network-logger-1.2.2.xpi",
           "update_hash": "sha256:8268a1e0f8e6f3ca3c36cf0b818dc69d91be6a0d1ad72ec630225eae270aca76"
+        },
+        {
+          "version": "1.3.0",
+          "update_link": "https://raw.githubusercontent.com/MordyHarbs/tab-network-logger-updates/main/releases/tab-network-logger-1.3.0.xpi",
+          "update_hash": "sha256:16c9f332a85d327588aaf1fd55362ec117748ca4fa859d2921f73efd3ac9f1d9"
         }
       ]
     }
